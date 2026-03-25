@@ -1,0 +1,336 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\forms\\frmmaytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmmaytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|C:\\Users\\Loi\\Documents\\doan\\buoi7\\quanlyquannet\\forms\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|C:\\Users\\Loi\\Documents\\doan\\buoi7\\quanlyquannet\\forms\\frmkhuvuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmkhuvuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\data\\maytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\data\\maytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|C:\\Users\\Loi\\Documents\\doan\\buoi7\\quanlyquannet\\forms\\frmmaytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmmaytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|C:\\Users\\Loi\\Documents\\doan\\buoi7\\quanlyquannet\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|C:\\Users\\Loi\\Documents\\doan\\buoi7\\quanlyquannet\\forms\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|C:\\Users\\Loi\\Documents\\doan\\buoi7\\quanlyquannet\\forms\\frmphienchoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmphienchoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\forms\\frmkhuvuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmkhuvuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\data\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\data\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\data\\khuvuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\data\\khuvuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\data\\phienchoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\data\\phienchoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\data\\qlbhcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\data\\qlbhcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\data\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\data\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\data\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\data\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\forms\\frmphienchoi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmphienchoi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\forms\\frmphienchoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmphienchoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\forms\\frmkhachhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmkhachhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|c:\\users\\loi\\documents\\doan\\buoi7\\quanlyquannet\\forms\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B52417F-A28E-4C99-AD8D-5FD65FBA3694}|QuanLyQuanNet\\QuanLyQuanNet.csproj|solutionrelative:quanlyquannet\\forms\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmHoaDon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmHoaDon.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmHoaDon.cs [Design]",
+              "RelativeToolTip": "..\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:16:53.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmKhuVuc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmKhuVuc.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmKhuVuc.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmKhuVuc.cs [Design]",
+              "RelativeToolTip": "..\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmKhuVuc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:47:55.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmDangNhap.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmDangNhap.cs [Design]",
+              "RelativeToolTip": "..\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:47:51.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmKhachHang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmKhachHang.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmKhachHang.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmKhachHang.cs [Design]",
+              "RelativeToolTip": "..\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:50:33.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Program.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Program.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T10:26:01.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmMayTinh.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmMayTinh.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmMayTinh.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmMayTinh.cs [Design]",
+              "RelativeToolTip": "QuanLyQuanNet\\Forms\\FrmMayTinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:44:03.082Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMayTinh.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmMayTinh.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmMayTinh.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmMayTinh.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Forms\\FrmMayTinh.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAjwH4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T10:36:56.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MayTinh.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\MayTinh.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Data\\MayTinh.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\MayTinh.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Data\\MayTinh.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAywCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:14:24.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmPhienChoi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmPhienChoi.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmPhienChoi.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmPhienChoi.cs [Design]",
+              "RelativeToolTip": "..\\DTH235694_HuynhPhuLoi_LTQLBUOI4_DOAN-main\\QuanLyQuanNet\\Forms\\FrmPhienChoi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T10:35:06.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaiKhoan.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\TaiKhoan.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Data\\TaiKhoan.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\TaiKhoan.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Data\\TaiKhoan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:00:29.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmKhuVuc.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmKhuVuc.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmKhuVuc.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmKhuVuc.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Forms\\FrmKhuVuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:58:35.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KhuVuc.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\KhuVuc.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Data\\KhuVuc.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\KhuVuc.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Data\\KhuVuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T14:24:47.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PhienChoi.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\PhienChoi.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Data\\PhienChoi.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\PhienChoi.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Data\\PhienChoi.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T08:49:02.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QLBHContext.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\QLBHContext.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Data\\QLBHContext.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\QLBHContext.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Data\\QLBHContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T14:24:50.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\HoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Data\\HoaDon.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\HoaDon.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Data\\HoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T14:24:45.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\KhachHang.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Data\\KhachHang.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Data\\KhachHang.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Data\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:53:12.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmPhienChoi.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmPhienChoi.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmPhienChoi.Designer.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmPhienChoi.Designer.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Forms\\FrmPhienChoi.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:01:22.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmKhachHang.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmKhachHang.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmKhachHang.Designer.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmKhachHang.Designer.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Forms\\FrmKhachHang.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T09:17:13.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmPhienChoi.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmPhienChoi.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmPhienChoi.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmPhienChoi.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Forms\\FrmPhienChoi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T10:35:51.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmKhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmKhachHang.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNet\\Forms\\FrmKhachHang.cs",
+              "ToolTip": "C:\\Users\\Loi\\Documents\\doan\\buoi7\\QuanLyQuanNet\\Forms\\FrmKhachHang.cs",
+              "RelativeToolTip": "QuanLyQuanNet\\Forms\\FrmKhachHang.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAApwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:20:36.106Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
